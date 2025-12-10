@@ -156,6 +156,7 @@ wandb/
 weights/
 *.weights
 *.pt
+!best.pt
 *.ts
 *.pb
 *.onnx
@@ -181,20 +182,34 @@ pnnx*
 # calibration image
 calibration_*.npy
 
-# Videos and Pictures
-*.mp4
-*.avi
-*.mov
-*.mkv
-*.webm
-*.jpg
-*.jpeg
-*.png
-*.bmp
-*.tiff
-*.gif
-*.svg
-*.webp
-*.heic
-*.ico
-*.raw
+# # Videos and Pictures
+# *.mp4
+# *.avi
+# *.mov
+# *.mkv
+# *.webm
+# *.jpg
+# *.jpeg
+# *.png
+# *.bmp
+# *.tiff
+# *.gif
+# *.svg
+# *.webp
+# *.heic
+# *.ico
+# *.raw
+
+# 过滤掉虚拟环境
+venv/
+__pycache__/
+
+# 过滤掉不需要的训练数据和权重(太大了传不上去)
+# 如果你想保留 best.pt，可以把下面这行删掉，但注意GitHub单文件不能超100MB
+runs/
+datasets/
+BCCD_Raw/
+
+# 过滤掉系统垃圾
+.DS_Store
+.vscode/
