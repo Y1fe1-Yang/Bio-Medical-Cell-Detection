@@ -1,6 +1,6 @@
-path: ./datasets/BCCD_YOLO  # 指向刚才生成的新目录
+path: ./datasets/BCCD_YOLO # 指向刚才生成的新目录
 train: images/train
 val: images/val
 
 nc: 3
-names: ['RBC', 'WBC', 'Platelets']
+names: ["RBC", "WBC", "Platelets"]

@@ -2,11 +2,12 @@
 
 BCCD Dataset is a small-scale dataset for blood cells detection.
 
-Thanks the original data and annotations from [cosmicad](https://github.com/cosmicad/dataset) and [akshaylamba](https://github.com/akshaylamba/all_CELL_data). The original dataset is re-organized into VOC format. BCCD Dataset is under *[MIT licence](./LICENSE)*.
+Thanks the original data and annotations from [cosmicad](https://github.com/cosmicad/dataset) and [akshaylamba](https://github.com/akshaylamba/all_CELL_data). The original dataset is re-organized into VOC format. BCCD Dataset is under _[MIT licence](./LICENSE)_.
 
 You can [download](https://github.com/Shenggan/BCCD_Dataset/releases) the `.rec` format for mxnet directly. The `.rec` file can be load by [mxnet.image.ImageDetIter](http://mxnet.incubator.apache.org/api/python/image/image.html?highlight=imagedetiter#mxnet.image.ImageDetIter).
 
 ### Data preparation
+
 Data preparation is important to use machine learning. In this project, the Faster R-CNN algorithm from [keras-frcnn](https://github.com/kbardool/keras-frcnn) for Object Detection is used.
 From this [dataset](https://github.com/Shenggan/BCCD_Dataset), [nicolaschen1](https://github.com/nicolaschen1) developed two Python scripts to make preparation data (CSV file and images) for recognition of abnormalities in blood cells on medical images.
 
@@ -15,18 +16,16 @@ From this [dataset](https://github.com/Shenggan/BCCD_Dataset), [nicolaschen1](ht
 
 #### Overview of dataset
 
-* You can see a example of the labeled cell image.
+- You can see a example of the labeled cell image.
 
   We have three kind of labels :
-
-  * RBC (Red Blood Cell)
-  * WBC (White Blood Cell)
-  * Platelets (血小板)
+  - RBC (Red Blood Cell)
+  - WBC (White Blood Cell)
+  - Platelets (血小板)
 
   ![example](./example.jpg)
 
-
-* The structure of the `BCCD_dataset`
+- The structure of the `BCCD_dataset`
 
   ```
   ├── BCCD
@@ -45,12 +44,11 @@ From this [dataset](https://github.com/Shenggan/BCCD_Dataset), [nicolaschen1](ht
   └── README.md
   ```
 
-* The  `JPEGImages`:
+- The `JPEGImages`:
+  - **Image Type** : _jpeg(JPEG)_
+  - **Width** x **Height** : _640 x 480_
 
-  * **Image Type** : *jpeg(JPEG)*
-  * **Width** x **Height** : *640 x 480*
-
-* The `Annotations` : The VOC format `.xml` for Object Detection, automatically generate by the label tools. Below is an example of `.xml` file.
+- The `Annotations` : The VOC format `.xml` for Object Detection, automatically generate by the label tools. Below is an example of `.xml` file.
 
   ```xml
   <annotation>
@@ -84,6 +82,3 @@ From this [dataset](https://github.com/Shenggan/BCCD_Dataset), [nicolaschen1](ht
   	</object>
   </annotation>
   ```
-
-
-
